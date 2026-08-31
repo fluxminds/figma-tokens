@@ -1,3 +1,5 @@
+
+
 # DTCG Design Token Manager
 
 A Figma plugin for importing and exporting [W3C Design Tokens Community Group (DTCG)](https://design-tokens.github.io/community-group/format/) format tokens.
@@ -22,8 +24,8 @@ A Figma plugin for importing and exporting [W3C Design Tokens Community Group (D
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/figma-token.git
-   cd figma-token
+   git clone https://github.com/fluxminds/figma-tokens.git
+   cd figma-tokens
    ```
 
 2. Install dependencies:
